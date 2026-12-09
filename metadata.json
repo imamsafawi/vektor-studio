@@ -1,0 +1,6 @@
+{
+  "name": "VektorStudio",
+  "description": "Editor grafis vektor desktop berbasis objek untuk membuat dan mengedit persegi, elips, garis, poligon, kurva pena, dan teks dengan transformasi, grup, undo/redo, serta ekspor/impor SVG dan PNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
